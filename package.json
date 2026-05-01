@@ -1,0 +1,23 @@
+{
+  "name": "notes-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "bin": {
+    "notes": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
