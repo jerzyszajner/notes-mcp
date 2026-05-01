@@ -16,3 +16,6 @@ npm-debug.log*
 
 .DS_Store
 Thumbs.db
+
+# Local-only Cursor rule
+.cursor/rules/notes-mcp-local.mdc
